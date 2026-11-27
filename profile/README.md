@@ -18,11 +18,4 @@ DocStyle is built around local-first collaboration:
 - **Self-hosted, no identity provider required:** passwords and one-time sign-in links work out of the box, and
   OIDC (such as Microsoft Entra ID) is optional.
 
-## Repositories
-
-| Repository | What |
-|---|---|
-| [DocStyle](https://github.com/DocStyleOrg/DocStyle) | The app: server, sync engine, web UI and TUI |
-| [loro-prosemirror](https://github.com/DocStyleOrg/loro-prosemirror) | DocStyle's fork of the Loro–ProseMirror binding |
-
 Learn more at **[doc.style](https://doc.style)**.
