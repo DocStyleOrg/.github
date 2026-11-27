@@ -1,4 +1,4 @@
-<p align="center">
+<p>
   <a href="https://doc.style">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DocStyleOrg/.github/main/logo.svg">
